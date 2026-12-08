@@ -1,0 +1,41 @@
+sample_index,sample_id,label,source_category,timestamp_utc
+0,tomato1,Fresh,dataset,2025-10-18 15:57:36+00:00
+1,tomato2,Fresh,dataset,2025-10-18 16:15:56+00:00
+2,tomato1,Fresh,dataset,2025-10-19 05:50:01+00:00
+3,tomato2,Fresh,dataset,2025-10-19 05:58:04+00:00
+4,tomato1,Fresh,dataset,2025-10-20 12:10:12+00:00
+5,tomato2,Fresh,dataset,2025-10-20 12:15:46+00:00
+6,tomato1,Fresh,dataset,2025-10-21 10:50:19+00:00
+7,tomato2,Fresh,dataset,2025-10-21 10:57:47+00:00
+8,tomato1,Intermediate fresh,dataset,2025-10-22 13:26:39+00:00
+9,tomato2,Intermediate fresh,dataset,2025-10-22 13:31:46+00:00
+10,tomato1,Intermediate fresh,dataset,2025-10-23 17:18:18+00:00
+11,tomato2,Intermediate fresh,dataset,2025-10-23 17:29:21+00:00
+12,tomato1,Intermediate fresh,dataset,2025-10-24 18:47:25+00:00
+13,tomato2,Intermediate fresh,dataset,2025-10-24 18:58:35+00:00
+14,tomato1,Intermediate fresh,dataset,2025-10-25 17:16:54+00:00
+15,tomato2,Intermediate fresh,dataset,2025-10-25 17:27:20+00:00
+16,tomato1,Intermediate fresh,dataset,2025-10-26 16:43:06+00:00
+17,tomato1,Intermediate fresh,dataset,2025-10-26 16:46:28+00:00
+18,tomato2,Intermediate fresh,dataset,2025-10-26 16:56:54+00:00
+19,tomato1,Intermediate fresh,dataset,2025-10-27 16:54:50+00:00
+20,tomato2,Intermediate fresh,dataset,2025-10-27 17:06:45+00:00
+21,tomato1,Intermediate fresh,dataset,2025-10-28 04:40:40+00:00
+22,tomato2,Intermediate fresh,dataset,2025-10-28 04:48:23+00:00
+23,tomato1,Intermediate fresh,dataset,2025-10-29 12:45:29+00:00
+24,tomato2,Intermediate fresh,dataset,2025-10-29 12:59:54+00:00
+25,tomato1,Intermediate fresh,dataset,2025-10-30 05:52:30+00:00
+26,tomato1,Intermediate fresh,dataset,2025-10-30 05:55:56+00:00
+27,tomato2,Intermediate fresh,dataset,2025-10-30 06:01:47+00:00
+28,tomato1,Intermediate fresh,dataset,2025-10-31 15:48:37+00:00
+29,tomato1,Intermediate fresh,dataset,2025-10-31 15:52:08+00:00
+30,tomato1,Rotten,dataset,2025-11-01 05:50:14+00:00
+31,tomato1,Rotten,dataset,2025-11-01 05:53:50+00:00
+32,tomato2,Rotten,dataset,2025-11-01 06:01:08+00:00
+33,tomato2,Rotten,dataset,2025-11-01 06:04:37+00:00
+34,tomato2,Rotten,dataset,2025-11-01 06:08:20+00:00
+35,tomato1,Rotten,dataset,2025-11-02 15:06:06+00:00
+36,tomato1,Rotten,dataset,2025-11-02 15:09:44+00:00
+37,tomato2,Rotten,dataset,2025-11-02 15:29:33+00:00
+38,tomato1,Rotten,dataset,2025-11-03 08:20:31+00:00
+39,tomato1,Rotten,dataset,2025-11-04 04:54:56+00:00

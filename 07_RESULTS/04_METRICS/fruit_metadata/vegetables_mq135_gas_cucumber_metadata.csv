@@ -1,0 +1,124 @@
+sample_index,sample_id,label,source_category,timestamp_utc
+0,cucumber1,Fresh,dataset,2025-11-08 16:14:49+00:00
+1,cucumber1,Fresh,dataset,2025-11-08 16:15:56+00:00
+2,cucumber1,Fresh,dataset,2025-11-08 16:17:03+00:00
+3,cucumber1,Fresh,dataset,2025-11-08 16:18:10+00:00
+4,cucumber1,Fresh,dataset,2025-11-08 16:19:21+00:00
+5,cucumber1,Fresh,dataset,2025-11-08 16:20:28+00:00
+6,cucumber1,Fresh,dataset,2025-11-08 16:21:45+00:00
+7,cucumber2,Fresh,dataset,2025-11-08 16:34:31+00:00
+8,cucumber2,Fresh,dataset,2025-11-08 16:35:39+00:00
+9,cucumber2,Fresh,dataset,2025-11-08 16:36:51+00:00
+10,cucumber2,Fresh,dataset,2025-11-08 16:37:59+00:00
+11,cucumber2,Fresh,dataset,2025-11-08 16:39:08+00:00
+12,cucumber2,Fresh,dataset,2025-11-08 16:40:16+00:00
+13,cucumber2,Fresh,dataset,2025-11-08 16:41:27+00:00
+14,cucumber2,Fresh,dataset,2025-11-08 16:42:54+00:00
+15,cucumber2,Fresh,dataset,2025-11-08 16:44:06+00:00
+16,cucumber2,Fresh,dataset,2025-11-08 16:45:21+00:00
+17,cucumber2,Fresh,dataset,2025-11-08 16:46:36+00:00
+18,cucumber3,Fresh,dataset,2025-11-08 17:32:01+00:00
+19,cucumber3,Fresh,dataset,2025-11-08 17:33:11+00:00
+20,cucumber3,Fresh,dataset,2025-11-08 17:34:19+00:00
+21,cucumber3,Fresh,dataset,2025-11-08 17:35:32+00:00
+22,cucumber3,Fresh,dataset,2025-11-08 17:36:52+00:00
+23,cucumber3,Fresh,dataset,2025-11-08 17:38:02+00:00
+24,cucumber3,Fresh,dataset,2025-11-08 17:39:15+00:00
+25,cucumber1,Fresh,dataset,2025-11-09 17:49:28+00:00
+26,cucumber1,Fresh,dataset,2025-11-09 17:50:38+00:00
+27,cucumber1,Fresh,dataset,2025-11-09 17:51:52+00:00
+28,cucumber1,Fresh,dataset,2025-11-09 17:53:01+00:00
+29,cucumber2,Fresh,dataset,2025-11-09 17:58:39+00:00
+30,cucumber2,Fresh,dataset,2025-11-09 17:59:48+00:00
+31,cucumber2,Fresh,dataset,2025-11-09 18:00:55+00:00
+32,cucumber2,Fresh,dataset,2025-11-09 18:02:02+00:00
+33,cucumber3,Fresh,dataset,2025-11-09 18:03:11+00:00
+34,cucumber3,Fresh,dataset,2025-11-09 18:05:53+00:00
+35,cucumber3,Fresh,dataset,2025-11-09 18:07:07+00:00
+36,cucumber1,Fresh,dataset,2025-11-10 16:23:59+00:00
+37,cucumber1,Fresh,dataset,2025-11-10 16:25:04+00:00
+38,cucumber1,Fresh,dataset,2025-11-10 16:26:10+00:00
+39,cucumber1,Fresh,dataset,2025-11-10 16:27:17+00:00
+40,cucumber1,Fresh,dataset,2025-11-10 16:28:29+00:00
+41,cucumber1,Fresh,dataset,2025-11-10 16:29:41+00:00
+42,cucumber1,Fresh,dataset,2025-11-10 16:30:49+00:00
+43,cucumber2,Fresh,dataset,2025-11-10 16:32:49+00:00
+44,cucumber2,Fresh,dataset,2025-11-10 16:33:55+00:00
+45,cucumber2,Fresh,dataset,2025-11-10 16:35:00+00:00
+46,cucumber2,Fresh,dataset,2025-11-10 16:36:05+00:00
+47,cucumber3,Fresh,dataset,2025-11-10 16:37:17+00:00
+48,cucumber3,Fresh,dataset,2025-11-10 16:38:29+00:00
+49,cucumber3,Fresh,dataset,2025-11-10 16:39:35+00:00
+50,cucumber3,Fresh,dataset,2025-11-10 16:40:57+00:00
+51,cucumber3,Fresh,dataset,2025-11-10 16:42:08+00:00
+52,cucumber3,Fresh,dataset,2025-11-10 16:43:23+00:00
+53,cucumber1,Intermediate fresh,dataset,2025-11-11 11:50:21+00:00
+54,cucumber1,Intermediate fresh,dataset,2025-11-11 11:51:26+00:00
+55,cucumber1,Intermediate fresh,dataset,2025-11-11 11:52:30+00:00
+56,cucumber1,Intermediate fresh,dataset,2025-11-11 11:53:34+00:00
+57,cucumber1,Intermediate fresh,dataset,2025-11-11 11:54:43+00:00
+58,cucumber1,Intermediate fresh,dataset,2025-11-11 11:55:53+00:00
+59,cucumber1,Intermediate fresh,dataset,2025-11-11 11:56:58+00:00
+60,cucumber1,Intermediate fresh,dataset,2025-11-11 11:58:06+00:00
+61,cucumber1,Intermediate fresh,dataset,2025-11-11 11:59:16+00:00
+62,cucumber2,Intermediate fresh,dataset,2025-11-11 12:00:08+00:00
+63,cucumber2,Intermediate fresh,dataset,2025-11-11 12:01:13+00:00
+64,cucumber2,Intermediate fresh,dataset,2025-11-11 12:02:19+00:00
+65,cucumber2,Intermediate fresh,dataset,2025-11-11 12:03:25+00:00
+66,cucumber3,Intermediate fresh,dataset,2025-11-11 12:04:35+00:00
+67,cucumber3,Intermediate fresh,dataset,2025-11-11 12:05:40+00:00
+68,cucumber3,Intermediate fresh,dataset,2025-11-11 12:06:52+00:00
+69,cucumber3,Intermediate fresh,dataset,2025-11-11 12:08:00+00:00
+70,cucumber3,Intermediate fresh,dataset,2025-11-11 12:09:11+00:00
+71,cucumber3,Intermediate fresh,dataset,2025-11-11 12:10:18+00:00
+72,cucumber3,Intermediate fresh,dataset,2025-11-11 12:11:24+00:00
+73,cucumber3,Intermediate fresh,dataset,2025-11-11 12:12:32+00:00
+74,cucumber3,Intermediate fresh,dataset,2025-11-11 12:13:42+00:00
+75,cucumber1,Intermediate fresh,dataset,2025-11-12 18:12:34+00:00
+76,cucumber1,Intermediate fresh,dataset,2025-11-12 18:13:43+00:00
+77,cucumber1,Intermediate fresh,dataset,2025-11-12 18:14:49+00:00
+78,cucumber1,Intermediate fresh,dataset,2025-11-12 18:15:56+00:00
+79,cucumber1,Intermediate fresh,dataset,2025-11-12 18:17:10+00:00
+80,cucumber2,Intermediate fresh,dataset,2025-11-12 18:18:44+00:00
+81,cucumber2,Intermediate fresh,dataset,2025-11-12 18:19:49+00:00
+82,cucumber2,Intermediate fresh,dataset,2025-11-12 18:20:56+00:00
+83,cucumber2,Intermediate fresh,dataset,2025-11-12 18:22:04+00:00
+84,cucumber3,Intermediate fresh,dataset,2025-11-12 18:22:47+00:00
+85,cucumber3,Intermediate fresh,dataset,2025-11-12 18:23:55+00:00
+86,cucumber3,Intermediate fresh,dataset,2025-11-12 18:25:03+00:00
+87,cucumber3,Intermediate fresh,dataset,2025-11-12 18:26:09+00:00
+88,cucumber3,Intermediate fresh,dataset,2025-11-12 18:27:18+00:00
+89,cucumber1,Intermediate fresh,dataset,2025-11-13 17:22:30+00:00
+90,cucumber1,Intermediate fresh,dataset,2025-11-13 17:22:49+00:00
+91,cucumber1,Intermediate fresh,dataset,2025-11-13 17:23:57+00:00
+92,cucumber1,Intermediate fresh,dataset,2025-11-13 17:25:05+00:00
+93,cucumber1,Intermediate fresh,dataset,2025-11-13 17:26:11+00:00
+94,cucumber2,Intermediate fresh,dataset,2025-11-13 17:27:06+00:00
+95,cucumber2,Intermediate fresh,dataset,2025-11-13 17:28:11+00:00
+96,cucumber2,Intermediate fresh,dataset,2025-11-13 17:29:18+00:00
+97,cucumber2,Intermediate fresh,dataset,2025-11-13 17:30:26+00:00
+98,cucumber2,Intermediate fresh,dataset,2025-11-13 17:31:41+00:00
+99,cucumber2,Intermediate fresh,dataset,2025-11-13 17:32:48+00:00
+100,cucumber2,Intermediate fresh,dataset,2025-11-13 17:33:53+00:00
+101,cucumber3,Intermediate fresh,dataset,2025-11-13 17:42:30+00:00
+102,cucumber3,Intermediate fresh,dataset,2025-11-13 17:43:35+00:00
+103,cucumber3,Intermediate fresh,dataset,2025-11-13 17:44:41+00:00
+104,cucumber3,Intermediate fresh,dataset,2025-11-13 17:45:47+00:00
+105,cucumber3,Intermediate fresh,dataset,2025-11-13 17:46:57+00:00
+106,cucumber3,Intermediate fresh,dataset,2025-11-13 17:48:05+00:00
+107,cucumber3,Intermediate fresh,dataset,2025-11-13 17:49:17+00:00
+108,cucumber3,Intermediate fresh,dataset,2025-11-13 17:50:29+00:00
+109,cucumber3,Intermediate fresh,dataset,2025-11-13 17:51:34+00:00
+110,cucumber3,Intermediate fresh,dataset,2025-11-13 17:52:43+00:00
+111,cucumber3,Intermediate fresh,dataset,2025-11-13 17:53:52+00:00
+112,cucumber3,Intermediate fresh,dataset,2025-11-13 17:55:01+00:00
+113,cucumber1,Rotten,dataset,2025-11-15 08:53:49+00:00
+114,cucumber1,Rotten,dataset,2025-11-15 08:54:54+00:00
+115,cucumber1,Rotten,dataset,2025-11-15 08:56:07+00:00
+116,cucumber1,Rotten,dataset,2025-11-15 08:57:13+00:00
+117,cucumber1,Rotten,dataset,2025-11-15 08:58:22+00:00
+118,cucumber1,Rotten,dataset,2025-11-15 08:59:29+00:00
+119,cucumber3,Rotten,dataset,2025-11-15 09:01:14+00:00
+120,cucumber3,Rotten,dataset,2025-11-15 09:02:21+00:00
+121,cucumber3,Rotten,dataset,2025-11-15 09:03:28+00:00
+122,cucumber3,Rotten,dataset,2025-11-15 09:04:35+00:00

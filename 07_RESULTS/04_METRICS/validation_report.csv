@@ -1,0 +1,1315 @@
+﻿file,dataset,samples,channels,status,errors,warnings
+07_RESULTS\01_RAW\beef\beef_10_clod_chuck.csv,beef,2220,11,PASS,,
+07_RESULTS\01_RAW\beef\beef_11_shin.csv,beef,2220,11,PASS,,
+07_RESULTS\01_RAW\beef\beef_12_fat.csv,beef,2220,11,PASS,,
+07_RESULTS\01_RAW\beef\beef_1_inside_outside.csv,beef,2220,11,PASS,,
+07_RESULTS\01_RAW\beef\beef_2_round.csv,beef,2220,11,PASS,,
+07_RESULTS\01_RAW\beef\beef_3_top_sirloin.csv,beef,2220,11,PASS,,
+07_RESULTS\01_RAW\beef\beef_4_tenderloin.csv,beef,2220,11,PASS,,
+07_RESULTS\01_RAW\beef\beef_5_flap_meat.csv,beef,2220,11,PASS,,
+07_RESULTS\01_RAW\beef\beef_6_striploin.csv,beef,2220,11,PASS,,
+07_RESULTS\01_RAW\beef\beef_7_rib_eye.csv,beef,2220,11,PASS,,
+07_RESULTS\01_RAW\beef\beef_8_skirt_meat.csv,beef,2220,11,PASS,,
+07_RESULTS\01_RAW\beef\beef_9_brisket.csv,beef,2220,11,PASS,,
+07_RESULTS\01_RAW\pork\S000_1.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_10.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_11.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_12.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_13.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_14.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_15.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_16.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_17.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_18.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_19.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_2.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_20.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_21.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_22.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_26.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_27.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_28.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_29.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_3.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_30.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_31.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_32.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_33.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_34.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_35.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_36.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_37.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_38.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_39.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_4.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_40.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_41.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_42.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_43.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_44.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_45.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_46.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_47.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_48.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_49.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_5.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_50.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_51.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_52.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_53.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_54.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_55.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_56.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_58.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_59.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_6.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_60.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_61.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_62.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_63.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_64.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_7.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_8.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S000_9.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_1.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_10.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_12.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_13.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_14.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_15.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_16.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_17.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_18.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_19.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_2.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_20.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_21.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_22.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_23.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_24.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_25.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_26.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_27.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_28.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_29.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_3.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_30.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_31.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_32.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_33.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_34.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_35.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_36.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_37.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_38.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_39.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_4.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_40.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_41.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_42.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_43.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_44.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_45.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_46.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_47.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_48.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_49.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_5.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_50.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_51.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_52.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_53.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_54.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_56.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_57.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_58.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_59.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_6.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_60.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_62.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_63.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_64.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_65.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S010_66.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_1.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_10.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_11.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_13.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_14.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_15.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_16.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_18.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_19.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_2.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_20.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_22.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_23.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_24.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_25.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_26.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_27.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_28.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_29.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_3.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_31.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_32.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_33.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_36.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_37.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_38.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_39.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_40.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_41.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_42.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_43.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_44.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_45.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_46.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_47.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_49.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_51.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_52.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_53.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_54.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_55.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_56.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_57.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_58.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_59.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_60.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_61.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_62.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_63.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_64.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_65.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_66.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_67.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_68.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_69.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_7.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_70.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_71.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_8.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S025_9.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_1.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_12.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_13.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_14.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_15.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_16.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_17.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_18.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_19.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_2.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_22.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_23.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_24.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_25.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_26.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_27.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_28.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_3.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_32.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_33.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_34.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_35.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_36.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_37.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_38.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_4.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_40.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_41.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_45.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_5.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_51.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_52.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_54.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_55.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_56.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_57.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_6.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_60.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_62.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_66.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_7.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_70.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_73.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_74.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_75.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_76.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_77.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_78.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_79.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_80.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_81.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_82.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_83.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_84.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_85.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_86.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_87.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_88.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_89.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S050_90.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_1.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_10.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_11.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_12.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_13.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_14.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_15.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_2.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_24.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_25.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_26.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_27.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_28.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_29.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_3.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_4.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_45.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_46.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_47.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_48.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_49.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_5.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_50.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_51.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_52.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_53.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_54.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_55.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_56.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_57.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_58.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_59.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_6.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_60.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_61.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_62.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_63.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_64.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_65.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_66.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_67.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_68.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_69.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_7.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_70.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_71.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_72.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_73.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_75.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_76.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_77.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_78.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_8.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_80.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_81.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_82.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_83.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_84.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_85.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S075_9.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_37.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_38.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_39.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_40.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_41.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_42.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_43.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_44.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_45.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_46.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_47.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_48.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_49.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_50.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_51.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_52.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_53.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_55.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_56.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_57.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_58.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_59.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_60.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_61.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_62.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_63.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_64.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_65.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_66.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_67.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_68.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_69.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_70.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_71.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_72.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_73.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_74.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_75.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_76.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_77.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_78.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_79.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_80.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_82.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_83.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_84.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_85.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_86.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_87.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_88.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_89.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_90.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_91.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_92.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_93.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_94.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_95.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_96.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_97.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S090_99.csv,pork,120,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_1.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_10.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_11.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_13.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_14.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_15.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_16.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_17.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_18.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_19.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_2.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_20.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_21.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_22.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_23.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_24.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_25.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_26.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_27.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_28.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_29.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_3.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_30.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_31.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_32.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_33.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_34.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_35.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_36.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_37.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_38.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_39.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_4.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_40.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_41.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_43.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_44.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_45.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_46.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_47.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_48.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_49.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_5.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_50.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_51.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_52.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_53.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_54.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_55.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_56.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_57.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_58.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_59.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_6.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_60.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_61.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_62.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_7.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_8.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\pork\S100_9.csv,pork,60,8,PASS,,
+07_RESULTS\01_RAW\nh3h2\nh3h2_mixture.csv,nh3h2,52535,10,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\explosives\sample_000.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_001.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_002.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_003.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_004.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_005.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_006.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_007.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_008.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_009.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_010.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_011.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_012.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_013.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_014.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_015.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_016.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_017.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_018.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_019.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_020.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_021.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_022.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_023.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_024.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_025.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_026.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_027.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_028.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_029.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_030.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_031.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_032.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_033.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_034.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_035.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_036.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_037.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_038.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_039.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_040.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_041.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_042.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_043.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_044.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_045.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_046.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_047.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_048.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_049.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_050.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_051.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_052.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_053.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_054.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_055.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_056.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_057.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_058.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_059.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_060.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_061.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_062.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_063.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_064.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_065.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_066.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_067.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_068.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_069.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_070.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_071.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_072.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_073.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_074.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_075.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_076.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_077.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_078.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_079.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_080.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_081.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_082.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_083.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_084.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_085.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_086.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_087.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_088.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_089.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_090.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_091.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_092.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_093.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_094.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_095.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_096.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_097.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_098.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_099.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_100.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_101.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_102.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_103.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_104.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_105.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_106.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_107.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_108.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_109.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_110.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_111.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_112.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_113.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_114.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_115.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_116.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_117.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_118.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_119.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_120.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_121.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_122.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_123.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_124.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_125.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_126.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_127.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_128.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_129.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_130.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_131.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_132.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_133.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_134.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_135.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_136.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_137.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_138.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_139.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_140.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_141.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_142.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_143.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_144.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_145.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_146.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_147.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_148.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_149.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_150.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_151.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_152.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_153.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_154.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_155.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_156.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_157.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_158.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_159.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_160.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_161.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_162.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_163.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_164.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_165.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_166.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_167.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_168.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_169.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_170.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_171.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_172.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_173.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_174.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_175.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_176.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_177.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_178.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_179.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_180.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_181.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_182.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_183.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_184.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_185.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_186.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_187.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_188.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_189.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_190.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_191.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_192.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_193.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_194.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_195.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_196.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_197.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_198.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_199.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_200.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_201.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_202.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_203.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_204.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_205.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_206.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_207.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_208.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_209.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_210.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_211.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_212.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_213.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_214.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_215.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_216.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_217.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_218.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_219.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_220.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_221.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_222.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_223.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_224.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_225.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_226.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_227.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_228.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_229.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_230.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_231.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_232.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_233.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_234.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_235.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_236.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_237.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_238.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_239.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_240.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_241.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_242.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_243.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_244.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_245.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_246.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_247.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_248.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_249.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_250.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_251.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_252.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_253.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_254.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_255.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_256.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_257.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_258.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_259.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_260.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_261.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_262.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_263.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_264.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_265.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_266.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_267.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_268.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_269.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_270.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_271.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_272.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_273.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_274.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_275.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_276.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_277.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_278.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_279.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_280.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_281.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_282.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_283.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_284.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_285.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_286.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_287.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_288.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_289.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_290.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_291.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_292.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_293.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_294.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_295.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_296.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_297.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_298.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_299.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_300.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_301.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_302.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_303.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_304.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_305.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_306.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_307.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_308.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_309.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_310.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_311.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_312.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_313.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_314.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_315.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_316.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_317.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_318.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_319.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_320.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_321.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_322.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_323.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_324.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_325.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_326.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_327.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_328.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_329.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_330.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_331.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_332.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_333.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_334.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_335.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_336.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_337.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_338.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_339.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_340.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_341.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_342.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_343.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_344.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_345.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_346.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_347.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_348.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_349.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_350.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_351.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_352.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_353.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_354.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_355.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_356.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_357.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_358.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_359.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_360.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_361.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_362.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_363.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_364.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_365.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_366.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_367.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_368.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_369.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_370.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_371.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_372.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_373.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_374.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_375.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_376.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_377.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_378.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_379.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_380.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_381.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_382.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_383.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_384.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_385.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_386.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_387.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_388.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_389.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_390.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_391.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_392.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_393.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_394.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_395.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_396.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_397.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_398.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_399.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_400.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_401.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_402.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_403.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_404.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_405.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_406.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_407.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_408.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_409.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_410.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_411.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_412.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_413.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_414.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_415.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_416.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_417.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_418.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\explosives\sample_419.csv,explosives,300,7,PASS,,
+07_RESULTS\01_RAW\polymer\polymer_all_ida.csv,polymer,3800,56,PASS,,
+07_RESULTS\01_RAW\staircase\staircase_all_samples.csv,staircase,99,450,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220414-bingtong-30ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220414-bingtong-30ppm-2.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220414-bingtong-30ppm-3.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220414-bingtong-30ppm-4.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220414-bingtong-30ppm-5.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220414-bingtong-50ppm-1.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220414-bingtong-50ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220414-bingtong-50ppm-3.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220414-bingtong-50ppm-4.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220414-bingtong-50ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220414-yichun-100ppm-1.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220414-yichun-100ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220414-yichun-100ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220414-yichun-100ppm-4.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220414-yichun-100ppm-5.csv,calibration,1457,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220415-bingtong-100ppm-1.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220415-bingtong-100ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220415-bingtong-100ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220415-bingtong-100ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220415-bingtong-100ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220415-yichun-30ppm-1.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220415-yichun-30ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220415-yichun-30ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220415-yichun-30ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220415-yichun-30ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220415-yichun-50ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220415-yichun-50ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220415-yichun-50ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220415-yichun-50ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220415-yichun-50ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220418-yisuanyizhi-100ppm-1.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220418-yisuanyizhi-100ppm-2.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220418-yisuanyizhi-100ppm-3.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220418-yisuanyizhi-100ppm-4.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220418-yisuanyizhi-100ppm-5.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220418-yisuanyizhi-30ppm-1.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220418-yisuanyizhi-30ppm-2.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220418-yisuanyizhi-30ppm-3.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220418-yisuanyizhi-30ppm-4.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220418-yisuanyizhi-30ppm-5.csv,calibration,1451,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220418-yisuanyizhi-50ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220418-yisuanyizhi-50ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220418-yisuanyizhi-50ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220418-yisuanyizhi-50ppm-4.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220418-yisuanyizhi-50ppm-5.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220419-siqingfunan-100ppm-1.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220419-siqingfunan-100ppm-2.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220419-siqingfunan-100ppm-3.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220419-siqingfunan-100ppm-4.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220419-siqingfunan-100ppm-5.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220419-siqingfunan-30ppm-1.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220419-siqingfunan-30ppm-2.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220419-siqingfunan-30ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220419-siqingfunan-30ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220419-siqingfunan-30ppm-5.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220419-siqingfunan-50ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220419-siqingfunan-50ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220419-siqingfunan-50ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220419-siqingfunan-50ppm-4.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220419-siqingfunan-50ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220420-yibingcun-100ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220420-yibingcun-100ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220420-yibingcun-100ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220420-yibingcun-100ppm-4.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220420-yibingcun-100ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220420-yibingcun-30ppm-1.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220420-yibingcun-30ppm-2.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220420-yibingcun-30ppm-3.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220420-yibingcun-30ppm-4.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220420-yibingcun-30ppm-5.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220420-yibingcun-50ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220420-yibingcun-50ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220420-yibingcun-50ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220420-yibingcun-50ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220420-yibingcun-50ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220421-zhengjiwan-100ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220421-zhengjiwan-100ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220421-zhengjiwan-100ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220421-zhengjiwan-100ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220421-zhengjiwan-100ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220421-zhengjiwan-30ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220421-zhengjiwan-30ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220421-zhengjiwan-30ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220421-zhengjiwan-30ppm-4.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220421-zhengjiwan-30ppm-5.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220421-zhengjiwan-50ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220421-zhengjiwan-50ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220421-zhengjiwan-50ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220421-zhengjiwan-50ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220421-zhengjiwan-50ppm-5.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220423-ben-30ppm-1.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220423-ben-30ppm-2.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220423-ben-30ppm-3.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220423-ben-30ppm-4.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220423-ben-30ppm-5.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220423-ben-50ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220423-ben-50ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220423-ben-50ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220423-ben-50ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220423-ben-50ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-ben-100ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-ben-100ppm-2.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-ben-100ppm-3.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-ben-100ppm-4.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-ben-100ppm-5.csv,calibration,1451,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-jiaquan-100ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-jiaquan-100ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-jiaquan-100ppm-3.csv,calibration,1457,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-jiaquan-100ppm-4.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-jiaquan-100ppm-5.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-jiaquan-30ppm-1.csv,calibration,1458,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-jiaquan-30ppm-2.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-jiaquan-30ppm-3.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-jiaquan-30ppm-4.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-jiaquan-30ppm-5.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-jiaquan-50ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-jiaquan-50ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-jiaquan-50ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-jiaquan-50ppm-4.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220425-jiaquan-50ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220426-anqi-100ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220426-anqi-100ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220426-anqi-100ppm-3.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220426-anqi-100ppm-4.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220426-anqi-100ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220426-anqi-30ppm-1.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220426-anqi-30ppm-2.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220426-anqi-30ppm-3.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220426-anqi-30ppm-4.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220426-anqi-30ppm-5.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220426-anqi-50ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220426-anqi-50ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220426-anqi-50ppm-3.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220426-anqi-50ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220426-anqi-50ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-silvyixi-100ppm-1.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-silvyixi-100ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-silvyixi-100ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-silvyixi-100ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-silvyixi-100ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-silvyixi-30ppm-1.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-silvyixi-30ppm-2.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-silvyixi-30ppm-3.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-silvyixi-30ppm-4.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-silvyixi-30ppm-5.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-silvyixi-50ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-silvyixi-50ppm-2.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-silvyixi-50ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-silvyixi-50ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-silvyixi-50ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-zhengdingan-30ppm-1.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-zhengdingan-30ppm-2.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-zhengdingan-30ppm-3.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-zhengdingan-30ppm-4.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220427-zhengdingan-30ppm-5.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220428-jiaben-100ppm-1.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220428-jiaben-100ppm-2.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220428-jiaben-100ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220428-jiaben-100ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220428-jiaben-100ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220428-jiaben-30ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220428-jiaben-30ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220428-jiaben-30ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220428-jiaben-30ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220428-jiaben-30ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220428-jiaben-50ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220428-jiaben-50ppm-2.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220428-jiaben-50ppm-3.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220428-jiaben-50ppm-4.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220428-jiaben-50ppm-5.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220429-yiquan-100ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220429-yiquan-100ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220429-yiquan-100ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220429-yiquan-100ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220429-yiquan-100ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220429-yiquan-30ppm-1.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220429-yiquan-30ppm-2.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220429-yiquan-30ppm-3.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220429-yiquan-30ppm-4.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220429-yiquan-30ppm-5.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220429-yiquan-50ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220429-yiquan-50ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220429-yiquan-50ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220429-yiquan-50ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220429-yiquan-50ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220505-zhengdingan-100ppm-1.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220505-zhengdingan-100ppm-2.csv,calibration,1457,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220505-zhengdingan-100ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220505-zhengdingan-100ppm-4.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220505-zhengdingan-100ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220505-zhengdingan-50ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220505-zhengdingan-50ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220505-zhengdingan-50ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220505-zhengdingan-50ppm-4.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220505-zhengdingan-50ppm-5.csv,calibration,1457,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220506-yisuan-100ppm-1.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220506-yisuan-100ppm-2.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220506-yisuan-100ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220506-yisuan-100ppm-4.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220506-yisuan-100ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220506-yisuan-30ppm-1.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220506-yisuan-30ppm-2.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220506-yisuan-30ppm-3.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220506-yisuan-30ppm-4.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220506-yisuan-30ppm-5.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220506-yisuan-50ppm-1.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220506-yisuan-50ppm-2.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220506-yisuan-50ppm-3.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220506-yisuan-50ppm-4.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhdf__20220506-yisuan-50ppm-5.csv,calibration,1457,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-anqi-100ppm-1.csv,calibration,1458,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-anqi-100ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-anqi-100ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-anqi-100ppm-4.csv,calibration,1458,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-anqi-100ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-anqi-30ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-anqi-30ppm-2.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-anqi-30ppm-3.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-anqi-30ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-anqi-30ppm-5.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-anqi-50ppm-1.csv,calibration,1457,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-anqi-50ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-anqi-50ppm-3.csv,calibration,1458,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-anqi-50ppm-4.csv,calibration,1457,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-anqi-50ppm-5.csv,calibration,1458,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-zhengjiwan-100ppm-1.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-zhengjiwan-100ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-zhengjiwan-100ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-zhengjiwan-100ppm-4.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-zhengjiwan-100ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-zhengjiwan-30ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-zhengjiwan-30ppm-2.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-zhengjiwan-30ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-zhengjiwan-30ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-zhengjiwan-30ppm-5.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-zhengjiwan-50ppm-1.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-zhengjiwan-50ppm-2.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-zhengjiwan-50ppm-3.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-zhengjiwan-50ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211210-zhengjiwan-50ppm-5.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211211-yiquan-100ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211211-yiquan-100ppm-2.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211211-yiquan-100ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211211-yiquan-100ppm-4.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211211-yiquan-100ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211211-yiquan-30ppm-1.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211211-yiquan-30ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211211-yiquan-30ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211211-yiquan-30ppm-4.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211211-yiquan-30ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211211-yiquan-50ppm-1.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211211-yiquan-50ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211211-yiquan-50ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211211-yiquan-50ppm-4.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211211-yiquan-50ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-jiaquan-100ppm-1.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-jiaquan-100ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-jiaquan-100ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-jiaquan-100ppm-4.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-jiaquan-100ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-jiaquan-30ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-jiaquan-30ppm-2.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-jiaquan-30ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-jiaquan-30ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-jiaquan-30ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-jiaquan-50ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-jiaquan-50ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-jiaquan-50ppm-3.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-jiaquan-50ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-jiaquan-50ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-zhengdingan-100ppm-1.csv,calibration,1457,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-zhengdingan-100ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-zhengdingan-100ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-zhengdingan-100ppm-4.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-zhengdingan-100ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-zhengdingan-30ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-zhengdingan-30ppm-2.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-zhengdingan-30ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-zhengdingan-30ppm-4.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-zhengdingan-30ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-zhengdingan-50ppm-1.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-zhengdingan-50ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-zhengdingan-50ppm-3.csv,calibration,1457,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-zhengdingan-50ppm-4.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211213-zhengdingan-50ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-silvyixi-100ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-silvyixi-100ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-silvyixi-100ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-silvyixi-100ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-silvyixi-100ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-silvyixi-30ppm-1.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-silvyixi-30ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-silvyixi-30ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-silvyixi-30ppm-4.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-silvyixi-30ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-silvyixi-50ppm-1.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-silvyixi-50ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-silvyixi-50ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-silvyixi-50ppm-4.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-silvyixi-50ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-siqingfunan-100ppm-1.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-siqingfunan-100ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-siqingfunan-100ppm-3.csv,calibration,1457,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-siqingfunan-100ppm-4.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-siqingfunan-100ppm-5.csv,calibration,1457,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-siqingfunan-30ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-siqingfunan-30ppm-2.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-siqingfunan-30ppm-3.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-siqingfunan-30ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-siqingfunan-30ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-siqingfunan-50ppm-1.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-siqingfunan-50ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-siqingfunan-50ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-siqingfunan-50ppm-4.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211214-siqingfunan-50ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-jiaben-100ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-jiaben-100ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-jiaben-100ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-jiaben-100ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-jiaben-100ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-jiaben-30ppm-1.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-jiaben-30ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-jiaben-30ppm-3.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-jiaben-30ppm-4.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-jiaben-30ppm-5.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-jiaben-50ppm-1.csv,calibration,1457,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-jiaben-50ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-jiaben-50ppm-3.csv,calibration,1457,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-jiaben-50ppm-4.csv,calibration,1457,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-jiaben-50ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-yisuan-100ppm-1.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-yisuan-100ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-yisuan-100ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-yisuan-100ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-yisuan-100ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-yisuan-30ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-yisuan-30ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-yisuan-30ppm-3.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-yisuan-30ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-yisuan-30ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-yisuan-50ppm-1.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-yisuan-50ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-yisuan-50ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-yisuan-50ppm-4.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211215-yisuan-50ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-ben-100ppm-1.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-ben-100ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-ben-100ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-ben-100ppm-4.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-ben-100ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-ben-30ppm-1.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-ben-30ppm-2.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-ben-30ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-ben-30ppm-4.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-ben-30ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-ben-50-ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-ben-50ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-ben-50ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-ben-50ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-ben-50ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-yibingcun-100ppm-1.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-yibingcun-100ppm-2.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-yibingcun-100ppm-3.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-yibingcun-100ppm-4.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-yibingcun-100ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-yibingcun-30ppm-1.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-yibingcun-30ppm-2.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-yibingcun-30ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-yibingcun-30ppm-4.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-yibingcun-30ppm-5.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-yibingcun-50ppm-1.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-yibingcun-50ppm-2.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-yibingcun-50ppm-3.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-yibingcun-50ppm-4.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20211216-yibingcun-50ppm-5.csv,calibration,1456,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220111-bingtong-100ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220111-bingtong-100ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220111-bingtong-100ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220111-bingtong-100ppm-4.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220111-bingtong-100ppm-5.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220111-bingtong-30ppm-1.csv,calibration,1460,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220111-bingtong-30ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220111-bingtong-30ppm-3.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220111-bingtong-30ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220111-bingtong-30ppm-5.csv,calibration,1453,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220111-bingtong-50ppm-1.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220111-bingtong-50ppm-2.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220111-bingtong-50ppm-3.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220111-bingtong-50ppm-4.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220111-bingtong-50ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220112-yichun-100ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220112-yichun-100ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220112-yichun-100ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220112-yichun-100ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220112-yichun-100ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220112-yichun-30ppm-1.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220112-yichun-30ppm-2.csv,calibration,1468,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220112-yichun-30ppm-3.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220112-yichun-30ppm-4.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220112-yichun-30ppm-5.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220118-yisuanyizhi-100ppm-1.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220118-yisuanyizhi-100ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220118-yisuanyizhi-100ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220118-yisuanyizhi-100ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220118-yisuanyizhi-100ppm-5.csv,calibration,1455,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220118-yisuanyizhi-30ppm-1.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220118-yisuanyizhi-30ppm-2.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220118-yisuanyizhi-30ppm-3.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220118-yisuanyizhi-30ppm-4.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220118-yisuanyizhi-30ppm-5.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220118-yisuanyizhi-50ppm-2.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220118-yisuanyizhi-50ppm-3.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220118-yisuanyizhi-50ppm-4.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220118-yisuanyizhi-50ppm-5.csv,calibration,1454,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220119-yichun-50ppm-1.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220119-yichun-50ppm-2.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220119-yichun-50ppm-3.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220119-yichun-50ppm-4.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\calibration\jiaozhun__20220119-yichun-50ppm-5.csv,calibration,1452,47,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_as7263_nir_apple.csv,fruit,231,7,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_as7263_nir_banana.csv,fruit,177,7,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_as7263_nir_mango.csv,fruit,104,7,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_as7263_nir_orange.csv,fruit,225,7,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_as7263_nir_strawberry.csv,fruit,20,7,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_mq135_gas_apple.csv,fruit,1230,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_mq135_gas_banana.csv,fruit,1068,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_mq135_gas_mango.csv,fruit,586,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_mq135_gas_orange.csv,fruit,1330,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_mq135_gas_strawberry.csv,fruit,131,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_mq4_gas_apple.csv,fruit,1237,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_mq4_gas_banana.csv,fruit,1078,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_mq4_gas_mango.csv,fruit,595,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_mq4_gas_orange.csv,fruit,1339,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_mq4_gas_strawberry.csv,fruit,132,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_tgs2602_gas_apple.csv,fruit,1221,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_tgs2602_gas_banana.csv,fruit,1063,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_tgs2602_gas_mango.csv,fruit,583,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_tgs2602_gas_orange.csv,fruit,1321,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\fruits\fruits_tgs2602_gas_strawberry.csv,fruit,131,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_as7263_nir_bellpepper.csv,fruit,53,7,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_as7263_nir_carrot.csv,fruit,96,7,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_as7263_nir_cucumber.csv,fruit,30,7,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_as7263_nir_potato.csv,fruit,57,7,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_as7263_nir_tomato.csv,fruit,40,7,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_mq135_gas_bellpepper.csv,fruit,221,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_mq135_gas_carrot.csv,fruit,596,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_mq135_gas_cucumber.csv,fruit,123,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_mq135_gas_potato.csv,fruit,251,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_mq135_gas_tomato.csv,fruit,175,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_mq4_gas_bellpepper.csv,fruit,220,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_mq4_gas_carrot.csv,fruit,599,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_mq4_gas_cucumber.csv,fruit,124,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_mq4_gas_potato.csv,fruit,255,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_mq4_gas_tomato.csv,fruit,176,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_tgs2602_gas_bellpepper.csv,fruit,219,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_tgs2602_gas_carrot.csv,fruit,593,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_tgs2602_gas_cucumber.csv,fruit,123,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_tgs2602_gas_potato.csv,fruit,247,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"
+07_RESULTS\01_RAW\fruit\vegetables\vegetables_tgs2602_gas_tomato.csv,fruit,174,2,WARNING,,"Data menggunakan sample_index, bukan waktu fisik"

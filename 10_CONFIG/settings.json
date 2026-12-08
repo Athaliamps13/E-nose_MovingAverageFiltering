@@ -1,0 +1,11 @@
+﻿{
+  "project_name": "SPS E-Nose Signal Processing",
+  "dataset_directory": "Datasets",
+  "results_directory": "07_RESULTS",
+  "raw_data_directory": "Datasets",
+  "python_output_directory": "07_RESULTS/02_PYTHON_FILTERED",
+  "rust_output_directory": "07_RESULTS/03_RUST_FILTERED",
+  "metrics_directory": "07_RESULTS/04_METRICS",
+  "plots_directory": "07_RESULTS/05_PLOTS",
+  "export_directory": "07_RESULTS/06_EXPORTS"
+}
