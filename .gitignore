@@ -1,0 +1,13 @@
+# Rust build files
+04_RUST/target/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
